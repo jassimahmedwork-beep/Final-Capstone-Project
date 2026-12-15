@@ -5,6 +5,7 @@ Final Capstone Project
 Jassim Ahmed Batch 6
 
 Dataset:Restaurant_Synthetic_Dataset.csv 
+
 Restaurants generate daily data about sales, orders, customers, discounts and ordering channels. However, without proper analysis, it can be difficult for restaurant management to understand business performance, recognise trends, anticipate future revenue and make informed decisions.
 
 Problem Statement
