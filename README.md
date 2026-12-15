@@ -10,6 +10,7 @@ Restaurants generate daily data about sales, orders, customers, discounts and or
 
 Problem Statement
 How can a restaurant use its historical sales and customer data to analyse business performance, understand ordering patterns and forecast future revenue to support better business decisions?
+
 What are you trying to solve?
 
 Sales performance analysis – Identify revenue trends and compare performance across different days of the week. Working interactive system for revenue generated for each day shows a graph✅
